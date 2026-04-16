@@ -1,0 +1,30 @@
+{
+    "name": "ferdhika31/php-crispy",
+    "description": "A custom Crypto utility PHP library that ports and wraps cryptography concepts from the go-crypsi module to make life easier when working with Digest, Cipher, HMAC, RSA, and RSA Digital Signatures natively in PHP.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Ferdhika31\\PhpCrispy\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Ferdhika31\\PhpCrispy\\Tests\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Ferdhika Yudira",
+            "email": "rpl4rt08@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "ext-openssl": "*",
+        "ext-hash": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0"
+    }
+}
